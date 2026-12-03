@@ -3825,3 +3825,28 @@ html:has(body.access-reduce-motion) {
         font-size: 10px;
     }
 }
+
+/* MY SKILLS - UNORDERED LIST & CUSTOM MARKER */
+
+.skills-glass ul.edu-skill-list {
+    display: table;
+    list-style-type: disc;
+    text-align: left;
+    margin: 15px auto 0;
+    padding-left: 20px;
+}
+
+.skills-glass .edu-skill-list li {
+    text-align: left;
+    color: #626B85;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+    padding-left: 5px;
+}
+
+.skills-glass .edu-skill-list li::marker {
+    content: "✦  ";
+    color: #8965D8;
+    font-size: 16px;
+}
